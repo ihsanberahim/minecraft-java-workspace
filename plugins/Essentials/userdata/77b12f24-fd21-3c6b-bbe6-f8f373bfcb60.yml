@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1778135294167
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1778135810013
+  login: 1778134296120
+money: '0'
+last-account-name: ARS20121
+lastlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 148.62189417205278
+  y: 75.0
+  z: 505.30000001192093
+  yaw: -22.20098876953125
+  pitch: -34.05000305175781
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 280.5108975399328
+  y: 70.0
+  z: 564.0107046535845
+  yaw: 163.34991455078125
+  pitch: 13.799957275390625

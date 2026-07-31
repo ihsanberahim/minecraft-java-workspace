@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 118.100.182.8
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1785490470076
+  login: 1785488510221
+money: '0'
+last-account-name: N1G4Z
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: -1811.3103478122873
+  y: 64.0
+  z: -130.25520826225713
+  yaw: 95.54168701171875
+  pitch: 6.271765232086182

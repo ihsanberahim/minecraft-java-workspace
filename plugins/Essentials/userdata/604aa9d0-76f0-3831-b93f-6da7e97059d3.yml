@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 193.32.248.148
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1782187060761
+  login: 1782187060526
+money: '0'
+last-account-name: mori3
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 199.5
+  y: 71.0
+  z: 547.5
+  yaw: 1.6047112941741943
+  pitch: 0.0

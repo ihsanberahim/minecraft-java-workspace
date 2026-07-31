@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1764877789945
+  login: 1764877788435
+money: '0'
+last-account-name: mita
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 445.64942444913896
+  y: 59.64992372562127
+  z: 535.1699161217991
+  yaw: -50.099822998046875
+  pitch: 22.79990005493164

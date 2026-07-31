@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.252.176.0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1757604599845
+  login: 1757603003395
+money: '0'
+last-account-name: Smok3LikeYami
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 288.50311973807175
+  y: 64.0
+  z: 422.0023063933179
+  yaw: -117.91716003417969
+  pitch: 19.96361541748047

@@ -1,0 +1,71 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1758270754704
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1764877781595
+  login: 1764877779907
+money: '0'
+last-account-name: SylasKaelvar
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 1445.5
+  y: 83.0
+  z: -81.5
+  yaw: 135.4880828857422
+  pitch: 10.462626457214355
+lastlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 1316.1130485268325
+  y: 181.0
+  z: -717.9295605636713
+  yaw: -7.1869797706604
+  pitch: 23.512645721435547
+homes:
+  home:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1445.9880504662713
+    y: 83.0
+    z: -81.30000001192093
+    yaw: 120.46923828125
+    pitch: 14.962664604187012
+  kael:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1332.38523995927
+    y: 88.0
+    z: -815.2094507032331
+    yaw: -174.76611328125
+    pitch: 13.106332778930664
+  sand:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: -3024.015788664662
+    y: 77.0
+    z: 807.8204039093165
+    yaw: 120.0341796875
+    pitch: 27.562597274780273
+  exp:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1316.2554070406577
+    y: 181.0
+    z: -718.4450030066657
+    yaw: 0.9130859375
+    pitch: 20.41886329650879

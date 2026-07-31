@@ -1,0 +1,71 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 121.121.48.205
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784178147415
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784178882481
+  login: 1784174701385
+money: '0'
+last-account-name: NikoBellic
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 604.1452944631886
+  y: 64.5625
+  z: 1315.8077160608477
+  yaw: -55.0489501953125
+  pitch: 17.099931716918945
+homes:
+  rumah1st:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 604.6999999880791
+    y: 64.0
+    z: 1318.4201910525808
+    yaw: 92.24977111816406
+    pitch: 14.700003623962402
+  adv1:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 733.1330005580501
+    y: 76.0
+    z: 2315.411963378662
+    yaw: -35.392208099365234
+    pitch: 30.149877548217773
+  miningbawah:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 827.3000000119209
+    y: 6.0
+    z: 2584.409957907057
+    yaw: -90.1437759399414
+    pitch: 39.749881744384766
+  miningbawahv2:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 860.3000000119209
+    y: -38.0
+    z: 2629.699999988079
+    yaw: -89.83660888671875
+    pitch: 14.999964714050293
+lastlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 498.69959921587014
+  y: 50.5
+  z: 1272.878708304231
+  yaw: -81.59283447265625
+  pitch: -2.550112009048462

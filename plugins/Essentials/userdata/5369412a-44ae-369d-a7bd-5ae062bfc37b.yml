@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1773697183475
+  login: 1773696728413
+money: '0'
+last-account-name: tzi_41TlO_03_15
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 203.30000001192093
+  y: 70.20000004768372
+  z: 541.3000000119209
+  yaw: 88.19866180419922
+  pitch: 23.850317001342773

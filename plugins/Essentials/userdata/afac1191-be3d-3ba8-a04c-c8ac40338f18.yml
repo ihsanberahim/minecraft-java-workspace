@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1781089716980
+  login: 1781089698344
+money: '0'
+last-account-name: aabbcc
+homes:
+  home:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1529.4033470359445
+    y: 74.0
+    z: -196.61034065750076
+    yaw: -85.90045166015625
+    pitch: 40.80034255981445
+logoutlocation:
+  world: c669f67d-9cff-429a-a522-36f815f63fa6
+  world-name: world_nether
+  x: 16.627687735572454
+  y: 28.992287631138847
+  z: -70.65173241093088
+  yaw: -178.35025024414062
+  pitch: 26.48468780517578

@@ -1,0 +1,71 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 176.65.149.126
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1764996660782
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1765016898079
+  login: 1765016896409
+money: '0'
+last-account-name: Dx_Kaito_27
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: -1331.9168468237342
+  y: 72.0
+  z: -1362.3232109236415
+  yaw: -29.10009765625
+  pitch: 42.90018081665039
+lastlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 1176.0376571750182
+  y: 88.9375
+  z: -1347.1522715415958
+  yaw: -84.7005844116211
+  pitch: 11.399980545043945
+homes:
+  exp:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1315.642269895843
+    y: 181.0
+    z: -717.2516002830461
+    yaw: -2.197662353515625
+    pitch: -12.150032997131348
+  farm:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1240.8132268809904
+    y: 81.0
+    z: -1136.678659850311
+    yaw: 78.6488037109375
+    pitch: 19.049983978271484
+  me:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1161.4241763153298
+    y: 91.0
+    z: -1360.1818943065978
+    yaw: -82.15058898925781
+    pitch: 14.55000114440918
+  new:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: -1339.217419787531
+    y: 72.0
+    z: -1369.7861602021364
+    yaw: 86.85015869140625
+    pitch: 38.55014419555664

@@ -1,0 +1,111 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 60.50.35.151
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1785463729906
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1785483124930
+  login: 1785461671326
+money: '0'
+last-account-name: greybreaker93
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 510.1212516192135
+  y: 53.0
+  z: 1251.683739058088
+  yaw: 125.25799560546875
+  pitch: 75.29998016357422
+homes:
+  home:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 520.069057311483
+    y: 63.0
+    z: 1254.1884031797865
+    yaw: 110.106201171875
+    pitch: 26.54996109008789
+  ifarm:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 498.5242720717505
+    y: 50.0
+    z: 1269.7246862268084
+    yaw: 0.7568246126174927
+    pitch: 58.35031509399414
+  iz:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 451.391964012476
+    y: 28.0
+    z: 1277.414594331457
+    yaw: -173.69677734375
+    pitch: 28.50048065185547
+  zf:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 452.8852459647752
+    y: 14.0
+    z: 1273.1678424659594
+    yaw: 37.799835205078125
+    pitch: 26.69997215270996
+  bs:
+    world: c669f67d-9cff-429a-a522-36f815f63fa6
+    world-name: world_nether
+    x: -394.44264566636576
+    y: 42.0
+    z: -334.30000001192093
+    yaw: 152.9986572265625
+    pitch: 47.5502815246582
+  ft:
+    world: c669f67d-9cff-429a-a522-36f815f63fa6
+    world-name: world_nether
+    x: -638.5855714549251
+    y: 60.0
+    z: -218.52145980950658
+    yaw: -21.1551513671875
+    pitch: 18.90021514892578
+  ss:
+    world: c669f67d-9cff-429a-a522-36f815f63fa6
+    world-name: world_nether
+    x: -954.8552238539272
+    y: 33.0
+    z: -213.2218260399521
+    yaw: -147.7518310546875
+    pitch: 24.299713134765625
+  bs2:
+    world: c669f67d-9cff-429a-a522-36f815f63fa6
+    world-name: world_nether
+    x: -1197.4152786875377
+    y: 35.5
+    z: -379.8267681332302
+    yaw: 110.2685546875
+    pitch: 34.200096130371094
+  skf:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1134.5226510643133
+    y: -19.0
+    z: 712.2375000119209
+    yaw: 1.92913818359375
+    pitch: 33.45020294189453
+lastlocation:
+  world: c669f67d-9cff-429a-a522-36f815f63fa6
+  world-name: world_nether
+  x: -1155.3832004285273
+  y: 26.240987945262948
+  z: -944.9299383763291
+  yaw: -154.9217529296875
+  pitch: 29.10000228881836

@@ -1,0 +1,47 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1760977162386
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1764877815649
+  login: 1764877813989
+money: '0'
+last-account-name: rich_rd_2
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 1530.6365914925627
+  y: 69.0
+  z: -195.44480349476086
+  yaw: -0.15011292695999146
+  pitch: 15.694581985473633
+lastlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 1730.0931826047854
+  y: 59.0
+  z: -964.6999999880791
+  yaw: -178.6855010986328
+  pitch: 16.557483673095703
+homes:
+  home:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1530.1032156132267
+    y: 74.0
+    z: -194.65782232176497
+    yaw: 7.093994140625
+    pitch: 4.380899906158447

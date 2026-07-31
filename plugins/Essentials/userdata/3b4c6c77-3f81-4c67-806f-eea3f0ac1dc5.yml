@@ -1,0 +1,63 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.64.62.236
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1757661082313
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1757668094638
+  login: 1757668053161
+money: '0'
+last-account-name: powergeng
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 277.4602636188441
+  y: 64.5
+  z: 447.5659708799755
+  yaw: 114.7453384399414
+  pitch: 8.699963569641113
+homes:
+  home:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 277.8958238641135
+    y: 64.0
+    z: 448.2450808934542
+    yaw: -174.4547119140625
+    pitch: 17.84995460510254
+  farm:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 193.56291866601555
+    y: 63.0
+    z: 490.2916771798205
+    yaw: 168.51849365234375
+    pitch: 28.499662399291992
+  dig:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 315.09108049978266
+    y: -30.0
+    z: 517.6999999880791
+    yaw: 107.364501953125
+    pitch: 37.79994201660156
+lastlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 315.96258408076136
+  y: -30.0
+  z: 517.4418056351536
+  yaw: 76.91233825683594
+  pitch: 33.1497917175293

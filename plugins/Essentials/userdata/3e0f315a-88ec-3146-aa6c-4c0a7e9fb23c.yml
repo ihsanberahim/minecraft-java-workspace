@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 118.100.180.206
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1785208133738
+  login: 1785208103762
+money: '0'
+last-account-name: GROOMUBEK
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: -1761.7161352080873
+  y: 64.0
+  z: -85.45673270870984
+  yaw: 160.5025634765625
+  pitch: 2.994562864303589

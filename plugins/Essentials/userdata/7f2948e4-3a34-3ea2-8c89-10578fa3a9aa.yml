@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 103.66.148.196
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1785426785581
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1785426990455
+  login: 1785426502773
+money: '0'
+last-account-name: SwellBeastt
+lastlocation:
+  world: c669f67d-9cff-429a-a522-36f815f63fa6
+  world-name: world_nether
+  x: -1235.4796034015544
+  y: 61.0
+  z: -387.69999998807907
+  yaw: -81.82666778564453
+  pitch: 15.353060722351074
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 452.07499998807907
+  y: 14.0
+  z: 1274.0039592706087
+  yaw: 70.92131042480469
+  pitch: 11.77762508392334

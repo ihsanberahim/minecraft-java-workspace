@@ -1,0 +1,37 @@
+# Minecraft Server Engine & Binaries
+*.jar
+BuildTools/
+bundler/
+libraries/
+versions/
+spigot-old.jar
+
+# Server World Data & Runtime Logs
+world/
+world_nether/
+world_the_end/
+logs/
+crash-reports/
+
+# Runtime Caches & Dynamic Database Files
+usercache.json
+usercache copy.json
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
+hs_err_pid*.log
+replay_pid*.log
+backup_*
+
+# Sensitive Secrets & Token Files
+plugins/DiscordSRV/
+plugins/AuthMe/authme.db
+
+# Plugin Executables & Dynamic Data
+plugins/*.jar
+plugins/*/data/
+plugins/Dynmap/web/tiles/
+plugins/PluginMetrics/
+plugins/bStats/
+plugins/_old/

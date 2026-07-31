@@ -1,0 +1,111 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 175.137.82.154
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1777708711896
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1783863716070
+  login: 1783863121841
+money: '0'
+lastlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 1430.8559616071516
+  y: 83.0
+  z: -80.48084009570852
+  yaw: -7.6396484375
+  pitch: 13.557697296142578
+homes:
+  end:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1938.2252330785975
+    y: -29.5
+    z: -1629.6331587505888
+    yaw: -87.68141174316406
+    pitch: 30.743072509765625
+  home:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1414.5
+    y: 64.0
+    z: -135.5
+    yaw: -90.0
+    pitch: 0.0
+  city:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1223.079147516446
+    y: -49.0
+    z: -102.0778529963576
+    yaw: -179.166015625
+    pitch: 8.776047706604004
+  zombie:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 2275.2847558878684
+    y: -19.0
+    z: -100.25001810456794
+    yaw: 24.39764404296875
+    pitch: -1.9819711446762085
+  endc:
+    world: 36e3cd73-28b1-4821-9191-924320b767ae
+    world-name: world_the_end
+    x: -879.3000000119209
+    y: 117.0
+    z: 2360.699999988079
+    yaw: 127.39093017578125
+    pitch: 17.770681381225586
+  sand:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: -3055.624266983686
+    y: 69.0
+    z: 487.6328985095996
+    yaw: 5.315611839294434
+    pitch: 10.267973899841309
+  enda:
+    world: 36e3cd73-28b1-4821-9191-924320b767ae
+    world-name: world_the_end
+    x: -3045.1571473646163
+    y: 106.0
+    z: 2307.3651551497446
+    yaw: 94.11309814453125
+    pitch: 31.55660629272461
+  perimeter:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1455.4238824003335
+    y: 63.0
+    z: -457.360828163424
+    yaw: 52.07916259765625
+    pitch: 84.07878875732422
+  monument:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: -291.2887195199144
+    y: 75.0
+    z: 767.2510953942963
+    yaw: 156.27703857421875
+    pitch: 16.86692237854004
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 1062.1528034678297
+  y: 152.0
+  z: 122.48448857055122
+  yaw: 162.97808837890625
+  pitch: 17.45439338684082
+last-account-name: SharkPorium

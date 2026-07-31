@@ -1,0 +1,127 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1758989605832
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1764877773197
+  login: 1764877771605
+money: '0'
+last-account-name: Saintklein
+lastlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 1151.300000011921
+  y: 64.0
+  z: -148.33833343626438
+  yaw: -85.19973754882812
+  pitch: 37.94999694824219
+logoutlocation:
+  world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+  world-name: world
+  x: 1197.5
+  y: 71.0
+  z: -126.5
+  yaw: -129.45005798339844
+  pitch: 9.29999828338623
+homes:
+  base:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1197.9585246557417
+    y: 71.0
+    z: -126.98580587702496
+    yaw: -87.60004425048828
+    pitch: 12.449997901916504
+  end:
+    world: 36e3cd73-28b1-4821-9191-924320b767ae
+    world-name: world_the_end
+    x: 100.3088477834904
+    y: 49.0
+    z: 0.3760662554721764
+    yaw: -170.4001922607422
+    pitch: 26.84998321533203
+  enderfarm:
+    world: 36e3cd73-28b1-4821-9191-924320b767ae
+    world-name: world_the_end
+    x: 254.90404626021223
+    y: 1.0
+    z: 0.845125891230781
+    yaw: -171.89599609375
+    pitch: 20.239574432373047
+  ely:
+    world: 36e3cd73-28b1-4821-9191-924320b767ae
+    world-name: world_the_end
+    x: -1182.9790228621084
+    y: 58.0
+    z: 97.60147470112808
+    yaw: -95.70181274414062
+    pitch: 65.55006408691406
+  ely2:
+    world: 36e3cd73-28b1-4821-9191-924320b767ae
+    world-name: world_the_end
+    x: -1210.699999988079
+    y: 106.0
+    z: -1818.699999988079
+    yaw: -52.65454864501953
+    pitch: -1.9499326944351196
+  expfarm:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1315.481812467363
+    y: 181.0
+    z: -718.6493199579392
+    yaw: -2.347900390625
+    pitch: 36.90009307861328
+  endtemple:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1998.3319261179888
+    y: -28.0
+    z: -1588.1549063081397
+    yaw: 172.055908203125
+    pitch: 2.399843692779541
+  book:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1369.6879064952882
+    y: 61.0
+    z: 161.6386387086531
+    yaw: -142.60186767578125
+    pitch: 28.05000877380371
+  mending:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 300.461828710665
+    y: 60.0
+    z: -361.30000001192093
+    yaw: -118.511962890625
+    pitch: 18.300537109375
+  trade:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1467.0644411387957
+    y: 63.0
+    z: 1386.9511785590105
+    yaw: -91.19973754882812
+    pitch: 3.150041103363037
+  cave:
+    world: cb22b88c-de37-44a9-9f4a-e4cc91909e67
+    world-name: world
+    x: 1655.3769303703564
+    y: 5.0
+    z: 3945.2495662822103
+    yaw: -80.09886932373047
+    pitch: -7.499911785125732
